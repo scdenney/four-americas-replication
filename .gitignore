@@ -1,0 +1,20 @@
+# Survey microdata and anything derived from it at the individual-respondent
+# level — never redistribute, see data/README.md. Regenerated locally by running
+# the code in order.
+*.dta
+*.sav
+*.por
+data/us_fourwave.csv
+data/us_full23_early.csv
+outputs/*.rds
+outputs/temporal_posteriors.csv
+
+# R / Python build artifacts
+.Rhistory
+.RData
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
