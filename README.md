@@ -54,6 +54,15 @@ one that lets them drift (`code/02_lca_temporal.R`), which licenses reading
 class prevalence as a trend rather than four different things being compared
 across years.
 
+Class prevalence (how many people are in each type) is survey-weighted
+throughout. The class-defining item-response profiles — what each type
+endorses, e.g. the fingerprint figure and the citizenship/birthplace
+percentages cited in the post — come from an unweighted model fit, since
+neither `poLCA` nor `glca` supports weighted estimation. A post hoc check
+(re-scoring the existing classification with survey weights rather than
+refitting) found this makes no material difference: every reported percentage
+shifts by well under two points.
+
 ## Citation
 
 Steven Denney, "Who are the Americans?" *Pixels & Patterns* (2026). Underlying
